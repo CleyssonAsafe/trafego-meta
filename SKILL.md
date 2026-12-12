@@ -33,7 +33,12 @@ Conferir tambem:
 
 ## 2. Montar
 
-**Objetivo:** funil sempre `OUTCOME_LEADS`, conjunto `OFFSITE_CONVERSIONS`, `promoted_object = {pixel_id, custom_event_type: "LEAD"}`. Nunca trafego nem visualizacao. Objetivo nao se edita depois (fb_meta_ads_optimization.md).
+**Campanha de VENDAS (site/checkout) ou venda pelo WhatsApp:** seguir `referencias/vendas-pixel-testes.md`
+(checklist antes de subir, pixel e API de Conversao por plataforma, conjunto por persona, metodo de testes,
+escala de +20%/dia depois de 7 dias). Objetivo `OUTCOME_SALES`, conjunto `OFFSITE_CONVERSIONS`,
+`promoted_object = {pixel_id, custom_event_type: "PURCHASE"}`. As travas da secao 0 valem igual.
+
+**Objetivo (lead, o padrao):** funil sempre `OUTCOME_LEADS`, conjunto `OFFSITE_CONVERSIONS`, `promoted_object = {pixel_id, custom_event_type: "LEAD"}`. Nunca trafego nem visualizacao. Objetivo nao se edita depois (fb_meta_ads_optimization.md).
 
 **Estruturas** (memory/06-Referencias/F04-Trafego-Pago/ref_meta_ads_campaign.md):
 - **Estrutura 1:** varios conjuntos, 1 anuncio por conjunto, verba no CONJUNTO (ABO). Sem verba total dita: cada criativo vira conjunto a R$10/dia, TODOS sobem e todos ativos (a campanha fica pausada ate o sim). Resumo com 3 numeros: quantos na pasta, quantos subiram, quantos ativos e quanto em cada (fb_estrutura1_todos_ativos.md).
@@ -75,6 +80,8 @@ Post existente: no `url_tags` do criativo. Teste final confere que os 5 campos G
 - Lista vazia da API nao prova ausencia, reconsultar antes de afirmar.
 
 ## 4. Otimizar e pausar
+
+- Metodo de testes (criativo primeiro, depois publico, depois destino), leitura por 7/15/30 dias e escala: `referencias/vendas-pixel-testes.md` secao 6. Pack novo de criativos toda semana.
 
 - Decisao e por **custo por lead QUALIFICADO na janela recente**, nunca CPM, CPL bruto ou acumulado (fb_criativo_novo_conjunto_separado.md, memory/05-Regras/F12-Dados-e-Relatorios/fb_lead_sempre_com_qualificado.md).
 - **Gasto em chamada separada (HARD):** `/insights` com `time_increment=1` e janela de 2 dias ou mais devolve spend 0 nas linhas com actions em parte das contas. Pedir gasto numa chamada e acoes noutra, juntando por `ad_id` e `date_start`, senao o CPL sai perto de zero (memory/06-Referencias/F12-Dados-e-Relatorios/ref_meta_gasto_zerado_com_actions.md).
