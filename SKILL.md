@@ -33,6 +33,12 @@ Conferir tambem:
 
 ## 2. Montar
 
+**Antes de montar, conforme o caso** (curso Expert Ads 2027, ja com as regras da casa por cima):
+- Estrutura da conta, publicos (controles x sugestoes, remarketing, semelhante), orcamento pelo lucro, regua de
+  metricas, negocio local, afiliado, IA e copy de venda: `referencias/estrutura-publicos-metricas.md`.
+- Venda no site ou checkout, venda pelo WhatsApp, pixel e API de Conversao, metodo de testes:
+  `referencias/vendas-pixel-testes.md`.
+
 **Campanha de VENDAS (site/checkout) ou venda pelo WhatsApp:** seguir `referencias/vendas-pixel-testes.md`
 (checklist antes de subir, pixel e API de Conversao por plataforma, conjunto por persona, metodo de testes,
 escala de +20%/dia depois de 7 dias). Objetivo `OUTCOME_SALES`, conjunto `OFFSITE_CONVERSIONS`,
