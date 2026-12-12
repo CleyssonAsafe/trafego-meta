@@ -87,6 +87,7 @@ Post existente: no `url_tags` do criativo. Teste final confere que os 5 campos G
 
 ## 4. Otimizar e pausar
 
+- **Acompanhar e melhorar campanha de LEAD (formulario/Typebot, E1 a R$10):** o que olhar, quando mexer e o que testar em `referencias/acompanhar-campanha-lead.md`.
 - Metodo de testes (criativo primeiro, depois publico, depois destino), leitura por 7/15/30 dias e escala: `referencias/vendas-pixel-testes.md` secao 6. Pack novo de criativos toda semana.
 
 - Decisao e por **custo por lead QUALIFICADO na janela recente**, nunca CPM, CPL bruto ou acumulado (fb_criativo_novo_conjunto_separado.md, memory/05-Regras/F12-Dados-e-Relatorios/fb_lead_sempre_com_qualificado.md).
